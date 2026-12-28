@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Azriel Fahrezhy – Belajar &amp; Berbagi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay" id="overlay" aria-hidden="true"></div>
+  <aside class="drawer" id="drawer" inert>
+    <div class="drawer-header">
+      <strong>Menu</strong>
+      <button class="icon-btn" id="closeMenu" type="button" aria-label="Tutup menu">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <nav class="drawer-links" aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#kompetensi">Kompetensi / Kemampuan</a>
+      <a href="#pekerjaan">Deskripsi / Pekerjaan</a>
+      <a href="#kontak">Silahkan Hubungi Saya</a>
+    </nav>
+  </aside>
+
+  <header id="beranda" tabindex="-1">
+    <div class="container navbar">
+      <a href="#beranda" class="brand">
+        <img src="assets/logo.png" alt="" class="brand-logo-img" />
+        <span class="brand-text">Azriel<br />Fahrezhy</span>
+      </a>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti ke tema terang">
+          <i class="fa-regular fa-sun" id="themeIcon" aria-hidden="true"></i>
+        </button>
+        <div class="divider"></div>
+        <button class="icon-btn" id="openMenu" type="button" aria-label="Buka menu" aria-controls="drawer" aria-expanded="false">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="hero-subtitle">Siswa TJKT-2025 &amp; IT Support Intern</p>
+        <h1 class="hero-title">Hai, Saya Muhammad Azriel Fahrezhy</h1>
+        <p class="hero-desc">
+          Saya adalah siswa Teknik Komputer dan Jaringan (TJKT-2025) di SMK AL-BAHRI yang
+          sedang menjalani Praktik Kerja Lapangan (PKL) di divisi IT PT AMERICAN STANDARD
+          (23 November 2026 – 21 Mei 2027). Sehari-hari saya menangani crimping kabel LAN,
+          diagnosa jaringan, konfigurasi &amp; backup CCTV (SADP Tools), instalasi ulang Windows,
+          perawatan printer kantor, serta membangun aplikasi internal berbasis HTML, JavaScript,
+          dan Google Apps Script.
+        </p>
+        <div class="hero-cta-row">
+          <a href="https://wa.me/62881025681757?s=t" target="_blank" rel="noopener" class="btn-blue">Hubungi Saya</a>
+          <div class="social-row">
+            <a href="https://www.instagram.com/arlflow_?lqvp=ODdtazN5NWZoaWoy" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://github.com/azrielfahrezhy9" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            <a href="https://wa.me/62881025681757?s=t" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <img src="assets/logo.png" alt="Foto profil Muhammad Azriel Fahrezhy" class="hero-photo" />
+      </div>
+    </section>
+
+    <section class="section-block" id="kompetensi" tabindex="-1">
+      <h2 class="section-title">Kompetensi / Kemampuan</h2>
+      <p class="section-subtitle">Dapat mengkonfigurasi perangkat atau tools dari beberapa vendor</p>
+
+      <div class="carousel-wrap">
+        <div class="carousel-track" id="carouselTrack" aria-live="polite"></div>
+        <button class="carousel-arrow" id="nextSlide" type="button" aria-label="Geser kompetensi" aria-controls="carouselTrack">
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <section class="section-block" id="pekerjaan" tabindex="-1">
+      <h2 class="section-title">Deskripsi / Pekerjaan</h2>
+      <p class="section-subtitle">Pekerjaan Yang Sedang Berlangsung Atau Sudah Selesai.</p>
+
+      <div class="jobs-grid">
+        <div class="job-item">
+          <div class="job-frame">
+            <img
+              src="https://via.placeholder.com/600x375/2f2f2f/ffffff?text=IT+INTERN+PT+AMERICAN+STANDARD"
+              alt="IT Intern PT American Standard"
+            />
+          </div>
+          <h3 class="job-title">IT INTERN (PKL)</h3>
+        </div>
+
+        <div class="job-item">
+          <div class="job-frame">
+            <img
+              src="https://via.placeholder.com/600x375/2f2f2f/ffffff?text=CCTV+%26+NETWORK+SUPPORT"
+              alt="CCTV dan Network Support"
+            />
+          </div>
+          <h3 class="job-title">CCTV &amp; NETWORK SUPPORT</h3>
+        </div>
+
+        <div class="job-item">
+          <div class="job-frame">
+            <img
+              src="https://via.placeholder.com/600x375/2f2f2f/ffffff?text=TINTASTOK+%26+APPS+SCRIPT"
+              alt="TintaStok dan Google Apps Script"
+            />
+          </div>
+          <h3 class="job-title">TINTASTOK &amp; APPS SCRIPT</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="kontak" tabindex="-1">
+      <div class="cta-panel">
+        <h2>Silahkan Hubungi Saya</h2>
+        <p>
+          Saya selalu terbuka untuk mendiskusikan proyek baru, ide kreatif, atau peluang
+          untuk menjadi bagian dari visi Anda.
+        </p>
+        <a href="https://wa.me/62881025681757?s=t" target="_blank" rel="noopener" class="btn-blue">
+          Hubungi Saya
+        </a>
+        <div class="social-row">
+          <a href="https://www.instagram.com/arlflow_?lqvp=ODdtazN5NWZoaWoy" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://github.com/azrielfahrezhy9" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+          <a href="https://wa.me/62881025681757?s=t" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      @Copyright Muhammad Azriel Fahrezhy. All Rights Reserved
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/62881025681757?s=t"
+    target="_blank"
+    rel="noopener"
+    class="wa-float"
+  >
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    <span>Bisa di Bantu.?</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
